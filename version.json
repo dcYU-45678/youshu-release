@@ -1,8 +1,8 @@
 {
-  "versionName": "6.1.1",
-  "versionCode": 31,
-  "url": "https://aka.doubaocdn.com/s/tUSxkDr03Y",
-  "sha256": "05d58cfb944dbd5b370fd3155b94048241f0d2f0f7af0db8bb85b79cab4e9b8a",
+  "versionName": "6.1.2",
+  "versionCode": 32,
+  "url": "https://aka.doubaocdn.com/s/lSVQ22TA5N",
+  "sha256": "2b6eead213f06ccadf06b995b186f18f278f462d98933d7a1f0ff464b32b941f",
   "size": 267700,
-  "notes": "6.1.1：安装前校验包版本，旧包不会再被递出去"
+  "notes": "6.1.2：残留旧包直接跳过并重新下载"
 }
