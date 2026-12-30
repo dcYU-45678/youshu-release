@@ -1,8 +1,8 @@
 {
   "versionName": "3.1.2",
   "versionCode": 20,
-  "url": "https://aka.doubaocdn.com/s/b9nPUk4BaA",
-  "sha256": "3722f45f7659c1a45fac7f2a21b39f4295bdfe500699457161cf48e190b32a98",
+  "url": "https://aka.doubaocdn.com/s/K0OVbjtU9j",
+  "sha256": "95a6c793a6ff7c2237a42fc99c91fbe35821647cb51d4e52ce09bce2325f0d92",
   "size": 267700,
-  "notes": "测试用：验证更新提示与下载链路"
+  "notes": "3.1.2：优化更新提示与稳定性"
 }
