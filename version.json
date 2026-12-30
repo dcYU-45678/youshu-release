@@ -1,8 +1,8 @@
 {
-  "versionName": "3.1.9",
-  "versionCode": 27,
-  "url": "https://aka.doubaocdn.com/s/8imxjYN9Ug",
-  "sha256": "6d9768d21fda3256f380b0e1c11e8b338710b51de9a16ddfe677f0057009365f",
+  "versionName": "3.1.11",
+  "versionCode": 29,
+  "url": "https://aka.doubaocdn.com/s/dvOyKUO6T7",
+  "sha256": "5e3967db4929bbd4862fb16f693e24f4dc32c411e0360051bdb09efaf6628447",
   "size": 267700,
-  "notes": "3.1.9：更新检查强制不走缓存"
+  "notes": "3.1.11：清单源改为国内加速镜像"
 }
