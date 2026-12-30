@@ -1,8 +1,8 @@
 {
-  "versionName": "3.1.7",
-  "versionCode": 25,
-  "url": "https://aka.doubaocdn.com/s/vfs6qygZXB",
-  "sha256": "4594814e76426f99c06e7e7dbe1d6261bc8faddf74961bb9240a79de5f33b6a9",
+  "versionName": "3.1.9",
+  "versionCode": 27,
+  "url": "https://aka.doubaocdn.com/s/8imxjYN9Ug",
+  "sha256": "6d9768d21fda3256f380b0e1c11e8b338710b51de9a16ddfe677f0057009365f",
   "size": 267700,
-  "notes": "3.1.7：检查更新不再卡住"
+  "notes": "3.1.9：更新检查强制不走缓存"
 }
