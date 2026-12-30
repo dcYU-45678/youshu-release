@@ -1,8 +1,8 @@
 {
   "versionName": "3.1.1",
   "versionCode": 19,
-  "url": "https://aka.doubaocdn.com/s/SdzMuddwuG",
-  "sha256": "0d0a8d706e00bf58ac1a4ce05b837af9bdd273d8dd70df457d83b390ea99cd03",
+  "url": "https://aka.doubaocdn.com/s/ogroXDd6QO",
+  "sha256": "c88a5e027681dc467741862a4e87ef774fea72bfeecceba3902bce3a49b54fe2",
   "size": 267700,
-  "notes": "更新链路联调版本"
+  "notes": "新增应用内更新：启动自动检查，有新版本时顶部提示"
 }
