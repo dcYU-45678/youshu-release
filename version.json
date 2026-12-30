@@ -1,8 +1,8 @@
 {
-  "versionName": "3.1.5",
-  "versionCode": 23,
-  "url": "https://aka.doubaocdn.com/s/lJj1OJUITD",
-  "sha256": "f02633ce536624a3d8336f3fbe93e2c41bf337cf069e70e58c4c34d4441ef65e",
+  "versionName": "3.1.7",
+  "versionCode": 25,
+  "url": "https://aka.doubaocdn.com/s/vfs6qygZXB",
+  "sha256": "4594814e76426f99c06e7e7dbe1d6261bc8faddf74961bb9240a79de5f33b6a9",
   "size": 267700,
-  "notes": "3.1.5：验证应用内更新链路"
+  "notes": "3.1.7：检查更新不再卡住"
 }
