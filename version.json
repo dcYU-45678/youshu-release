@@ -1,8 +1,8 @@
 {
   "versionName": "3.1.1",
   "versionCode": 19,
-  "url": "https://aka.doubaocdn.com/s/ctSUuQAUtP",
-  "sha256": "7fe65fe602373239ac40501672c6aa7008c84d07c31db053dfbabf1f67d76644",
+  "url": "https://aka.doubaocdn.com/s/b9nPUk4BaA",
+  "sha256": "3722f45f7659c1a45fac7f2a21b39f4295bdfe500699457161cf48e190b32a98",
   "size": 267700,
-  "notes": "应用内更新正式版：启动自动检查，底部提示条（失败可重试）"
+  "notes": "应用内更新正式版（关闭调试模式）"
 }
