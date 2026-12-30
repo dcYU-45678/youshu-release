@@ -1,8 +1,8 @@
 {
-  "versionName": "6.1.0",
-  "versionCode": 30,
-  "url": "https://aka.doubaocdn.com/s/4oikEll9rO",
-  "sha256": "c17f4acdb8ebdba7ffd4eb905275714a8f92ecd5403cc06b99996fbad70359ab",
+  "versionName": "6.1.1",
+  "versionCode": 31,
+  "url": "https://aka.doubaocdn.com/s/tUSxkDr03Y",
+  "sha256": "05d58cfb944dbd5b370fd3155b94048241f0d2f0f7af0db8bb85b79cab4e9b8a",
   "size": 267700,
-  "notes": "6.1.0：正式版。晴空玻璃账本视觉 + 应用内自动更新"
+  "notes": "6.1.1：安装前校验包版本，旧包不会再被递出去"
 }
