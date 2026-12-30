@@ -1,8 +1,8 @@
 {
   "versionName": "3.1.1",
   "versionCode": 19,
-  "url": "https://aka.doubaocdn.com/s/mwy1kHG96a",
-  "sha256": "d479621867a73426e9df72683cd5666887bf689fbd3d7ef7aa165f3624e5a467",
+  "url": "https://aka.doubaocdn.com/s/HKF4qMViXA",
+  "sha256": "03c01fabdf269f3dcd8f984ffb8bc7cebb575d89021b91c1546e270f22f4e210",
   "size": 267700,
-  "notes": "新增应用内更新：启动自动检查，有新版本时顶部提示条"
+  "notes": "应用内更新正式版：启动自动检查，有新版本时底部提示条"
 }
