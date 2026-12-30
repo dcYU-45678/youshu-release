@@ -1,8 +1,8 @@
 {
-  "versionName": "3.1.4",
-  "versionCode": 22,
-  "url": "https://aka.doubaocdn.com/s/Ykr1PWnBlu",
-  "sha256": "df3d64e332963634a9b5ca10bf6bdac7ad1620e6cdf9799d3a9b1b1f2411e7be",
+  "versionName": "3.1.5",
+  "versionCode": 23,
+  "url": "https://aka.doubaocdn.com/s/lJj1OJUITD",
+  "sha256": "f02633ce536624a3d8336f3fbe93e2c41bf337cf069e70e58c4c34d4441ef65e",
   "size": 267700,
-  "notes": "3.1.4：修复重复安装旧包的问题"
+  "notes": "3.1.5：验证应用内更新链路"
 }
