@@ -1,8 +1,8 @@
 {
-  "versionName": "3.1.11",
-  "versionCode": 29,
-  "url": "https://aka.doubaocdn.com/s/dvOyKUO6T7",
-  "sha256": "5e3967db4929bbd4862fb16f693e24f4dc32c411e0360051bdb09efaf6628447",
+  "versionName": "6.1.0",
+  "versionCode": 30,
+  "url": "https://aka.doubaocdn.com/s/4oikEll9rO",
+  "sha256": "c17f4acdb8ebdba7ffd4eb905275714a8f92ecd5403cc06b99996fbad70359ab",
   "size": 267700,
-  "notes": "3.1.11：清单源改为国内加速镜像"
+  "notes": "6.1.0：正式版。晴空玻璃账本视觉 + 应用内自动更新"
 }
